@@ -34,3 +34,7 @@ quantbot okx leverage
 ```
 
 模拟订单默认锁定；即使解锁也强制单笔合约数上限、止损价和确认词。实际可用杠杆由 OKX 账户层级与平台风险限制决定。
+
+## 相关文档
+
+- [币安现货量化工具说明](docs/binance-spot-quant.md)：本机 `C:\Users\Administrator\Documents\BinanceSpotQuant` 币安现货实盘量化软件的功能、启动方式与注意事项。
